@@ -1,0 +1,8 @@
+{
+"name":"Salcoms Notifications",
+"short_name":"Salcoms",
+"display":"standalone",
+"start_url":"./",
+"theme_color":"#0A2A66",
+"background_color":"#0A2A66"
+}
